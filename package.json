@@ -1,0 +1,54 @@
+{
+  "name": "dsh-sidebar-panel-order",
+  "version": "1.0.0",
+  "description": "Drag to reorder the left sidebar panel entries (Plugins, Market, Schedules, and any plugin-added panel) in DeepSeek Harness. Order persists across restarts; works in any UI language.",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js",
+    "./package.json": "./package.json"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-sidebar"
+      ]
+    }
+  },
+  "engines": {
+    "dsh": ">=0.2.2-rc.3 <0.3.0"
+  },
+  "files": [
+    "lib",
+    "cordis.patch.yml",
+    "README.md",
+    "README.zh.md",
+    "LICENSE",
+    "icon.svg"
+  ],
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "sidebar",
+    "drag-and-drop",
+    "reorder",
+    "ui"
+  ],
+  "icon": "./icon.svg",
+  "author": "creed04369",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/creed04369/dsh-sidebar-panel-order.git"
+  },
+  "homepage": "https://github.com/creed04369/dsh-sidebar-panel-order#readme",
+  "bugs": {
+    "url": "https://github.com/creed04369/dsh-sidebar-panel-order/issues"
+  },
+  "license": "MIT"
+}

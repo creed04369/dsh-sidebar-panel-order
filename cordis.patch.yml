@@ -1,0 +1,6 @@
+# dsh-sidebar-panel-order bundle patch: 把插件挂进 profile 的配置树。
+# 行 id 即该插件的标识；name 指向包，宿主半侧加载 exports "."，浏览器半侧
+# 按 package.json 的 dsh.client 声明加载 exports "./client"。
+- insert:
+    - id: sidebar-panel-order
+      name: 'dsh-sidebar-panel-order'
